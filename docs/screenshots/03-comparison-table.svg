@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="1280" height="720" fill="#F7F8FA"/>
+
+  <!-- Left Sidebar -->
+  <rect x="0" y="0" width="268" height="720" fill="#FFFFFF"/>
+  <line x1="268" y1="0" x2="268" y2="720" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="20" y="38" font-size="18" font-weight="700" fill="#0F172A">The Tie Breaker</text>
+  <line x1="0" y1="64" x2="268" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="16" y="80" width="236" height="40" rx="8" fill="#0F172A"/>
+  <text x="134" y="105" text-anchor="middle" font-size="13" font-weight="600" fill="#FFFFFF">+ New Decision</text>
+  <line x1="0" y1="136" x2="268" y2="136" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="12" y="156" width="244" height="52" rx="8" fill="#F1F5F9"/>
+  <text x="24" y="178" font-size="13" font-weight="600" fill="#0F172A">Startup CTO vs. Staff Role</text>
+  <text x="24" y="196" font-size="11" fill="#64748B">2 options · Just now</text>
+
+  <!-- Top Header -->
+  <rect x="269" y="0" width="1011" height="64" fill="#FFFFFF"/>
+  <line x1="269" y1="64" x2="1280" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="304" y="38" font-size="13" fill="#64748B">Decisions /</text>
+  <text x="380" y="38" font-size="13" font-weight="600" fill="#0F172A">Startup CTO vs. Staff Role</text>
+  <rect x="1146" y="16" width="100" height="32" rx="8" fill="#0F172A"/>
+  <text x="1196" y="36" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">Copy Brief</text>
+
+  <!-- Tabs -->
+  <rect x="304" y="84" width="388" height="40" rx="8" fill="#E2E8F0"/>
+  <text x="365" y="109" text-anchor="middle" font-size="13" font-weight="500" fill="#475569">Pros &amp; Cons</text>
+  <rect x="424" y="88" width="142" height="32" rx="6" fill="#FFFFFF"/>
+  <text x="495" y="109" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">Comparison Table</text>
+  <text x="628" y="109" text-anchor="middle" font-size="13" font-weight="500" fill="#475569">SWOT Analysis</text>
+
+  <!-- Table Container -->
+  <rect x="304" y="140" width="942" height="552" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Card Header -->
+  <text x="328" y="170" font-size="14" font-weight="600" fill="#0F172A">Weighted Comparison Matrix</text>
+  <text x="328" y="188" font-size="12" fill="#64748B">Set each criterion priority (1x–3x) or fine-tune any 1–10 score to reflect your priorities.</text>
+  <text x="1222" y="178" text-anchor="end" font-size="12" font-family="ui-monospace, monospace" fill="#64748B">4 criteria · 2 options</text>
+  <line x1="304" y1="204" x2="1246" y2="204" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Table Header Row -->
+  <rect x="305" y="205" width="940" height="54" fill="#F8FAFC"/>
+  <text x="328" y="236" font-size="12" font-weight="600" fill="#475569">Criterion &amp; Priority</text>
+
+  <line x1="564" y1="204" x2="564" y2="626" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="584" y="229" font-size="13" font-weight="600" fill="#0F172A">Join Series A Startup</text>
+  <text x="892" y="229" text-anchor="end" font-size="12" font-weight="600" fill="#1D4ED8">Leading</text>
+  <text x="584" y="246" font-size="11" fill="#64748B">Founding leadership &amp; equity upside</text>
+
+  <line x1="905" y1="204" x2="905" y2="626" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="925" y="229" font-size="13" font-weight="600" fill="#0F172A">Stay as Staff Engineer</text>
+  <text x="925" y="246" font-size="11" fill="#64748B">Liquid comp &amp; schedule stability</text>
+  <line x1="304" y1="259" x2="1246" y2="259" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Row 1: Financial Upside -->
+  <text x="328" y="284" font-size="13" font-weight="600" fill="#0F172A">Financial Upside</text>
+  <text x="328" y="302" font-size="11" fill="#64748B">5-year expected net wealth</text>
+  <rect x="328" y="312" width="96" height="22" rx="5" fill="#F1F5F9"/>
+  <text x="344" y="327" font-size="11" font-family="ui-monospace, monospace" fill="#64748B">1x</text>
+  <rect x="362" y="314" width="28" height="18" rx="4" fill="#FFFFFF"/>
+  <text x="376" y="327" text-anchor="middle" font-size="11" font-weight="700" font-family="ui-monospace, monospace" fill="#0F172A">2x</text>
+  <text x="406" y="327" font-size="11" font-family="ui-monospace, monospace" fill="#64748B">3x</text>
+
+  <text x="584" y="284" font-size="14" font-weight="700" font-family="ui-monospace, monospace" fill="#15803D">9<tspan fill="#94A3B8" font-weight="400">/10</tspan></text>
+  <rect x="584" y="293" width="300" height="4" rx="2" fill="#F1F5F9"/>
+  <rect x="584" y="293" width="270" height="4" rx="2" fill="#16A34A"/>
+  <text x="584" y="314" font-size="12" fill="#475569">Meaningful founding equity with high</text>
+  <text x="584" y="330" font-size="12" fill="#475569">asymmetric upside on exit or Series B/C.</text>
+
+  <text x="925" y="284" font-size="14" font-weight="700" font-family="ui-monospace, monospace" fill="#0F172A">7<tspan fill="#94A3B8" font-weight="400">/10</tspan></text>
+  <rect x="925" y="293" width="300" height="4" rx="2" fill="#F1F5F9"/>
+  <rect x="925" y="293" width="210" height="4" rx="2" fill="#94A3B8"/>
+  <text x="925" y="314" font-size="12" fill="#475569">High guaranteed cash and liquid RSUs</text>
+  <text x="925" y="330" font-size="12" fill="#475569">with capped long-term multiplier.</text>
+  <line x1="304" y1="348" x2="1246" y2="348" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Row 2: Work-Life Predictability -->
+  <text x="328" y="374" font-size="13" font-weight="600" fill="#0F172A">Work-Life Predictability</text>
+  <text x="328" y="392" font-size="11" fill="#64748B">Protected evenings &amp; low burnout</text>
+  <rect x="328" y="402" width="96" height="22" rx="5" fill="#F1F5F9"/>
+  <text x="344" y="417" font-size="11" font-family="ui-monospace, monospace" fill="#64748B">1x</text>
+  <text x="376" y="417" text-anchor="middle" font-size="11" font-family="ui-monospace, monospace" fill="#64748B">2x</text>
+  <rect x="392" y="404" width="30" height="18" rx="4" fill="#FFFFFF"/>
+  <text x="407" y="417" text-anchor="middle" font-size="11" font-weight="700" font-family="ui-monospace, monospace" fill="#0F172A">3x</text>
+
+  <text x="584" y="374" font-size="14" font-weight="700" font-family="ui-monospace, monospace" fill="#0F172A">5<tspan fill="#94A3B8" font-weight="400">/10</tspan></text>
+  <rect x="584" y="383" width="300" height="4" rx="2" fill="#F1F5F9"/>
+  <rect x="584" y="383" width="150" height="4" rx="2" fill="#94A3B8"/>
+  <text x="584" y="404" font-size="12" fill="#475569">Frequent launch crunches and incident</text>
+  <text x="584" y="420" font-size="12" fill="#475569">ownership blur weekday boundaries.</text>
+
+  <text x="925" y="374" font-size="14" font-weight="700" font-family="ui-monospace, monospace" fill="#15803D">9<tspan fill="#94A3B8" font-weight="400">/10</tspan></text>
+  <rect x="925" y="383" width="300" height="4" rx="2" fill="#F1F5F9"/>
+  <rect x="925" y="383" width="270" height="4" rx="2" fill="#16A34A"/>
+  <text x="925" y="404" font-size="12" fill="#475569">Mature on-call rotation and clear scope</text>
+  <text x="925" y="420" font-size="12" fill="#475569">protect evenings with family reliably.</text>
+  <line x1="304" y1="438" x2="1246" y2="438" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Row 3: Career Trajectory -->
+  <text x="328" y="464" font-size="13" font-weight="600" fill="#0F172A">Leadership Trajectory</text>
+  <text x="328" y="482" font-size="11" fill="#64748B">Executive scope &amp; autonomy</text>
+  <rect x="328" y="492" width="96" height="22" rx="5" fill="#F1F5F9"/>
+  <text x="344" y="507" font-size="11" font-family="ui-monospace, monospace" fill="#64748B">1x</text>
+  <text x="376" y="507" text-anchor="middle" font-size="11" font-family="ui-monospace, monospace" fill="#64748B">2x</text>
+  <rect x="392" y="494" width="30" height="18" rx="4" fill="#FFFFFF"/>
+  <text x="407" y="507" text-anchor="middle" font-size="11" font-weight="700" font-family="ui-monospace, monospace" fill="#0F172A">3x</text>
+
+  <text x="584" y="464" font-size="14" font-weight="700" font-family="ui-monospace, monospace" fill="#15803D">10<tspan fill="#94A3B8" font-weight="400">/10</tspan></text>
+  <rect x="584" y="473" width="300" height="4" rx="2" fill="#F1F5F9"/>
+  <rect x="584" y="473" width="300" height="4" rx="2" fill="#16A34A"/>
+  <text x="584" y="494" font-size="12" fill="#475569">Immediate Head of Engineering mandate,</text>
+  <text x="584" y="510" font-size="12" fill="#475569">board visibility, and hiring control.</text>
+
+  <text x="925" y="464" font-size="14" font-weight="700" font-family="ui-monospace, monospace" fill="#0F172A">6<tspan fill="#94A3B8" font-weight="400">/10</tspan></text>
+  <rect x="925" y="473" width="300" height="4" rx="2" fill="#F1F5F9"/>
+  <rect x="925" y="473" width="180" height="4" rx="2" fill="#94A3B8"/>
+  <text x="925" y="494" font-size="12" fill="#475569">Strong technical influence, but slow</text>
+  <text x="925" y="510" font-size="12" fill="#475569">multi-year promotion queue to VP.</text>
+
+  <!-- Weighted Total Footer Row -->
+  <line x1="304" y1="534" x2="1246" y2="534" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="305" y="535" width="940" height="90" fill="#F8FAFC"/>
+  <text x="328" y="574" font-size="14" font-weight="700" fill="#0F172A">Weighted Total</text>
+  <text x="328" y="594" font-size="12" fill="#64748B">Sum of (Score × Priority)</text>
+
+  <text x="584" y="576" font-size="20" font-weight="700" font-family="ui-monospace, monospace" fill="#1D4ED8">7.9 <tspan font-size="12" font-weight="400" fill="#64748B">/ 10</tspan></text>
+  <text x="892" y="576" text-anchor="end" font-size="12" font-weight="600" fill="#334155">Highest score</text>
+  <text x="584" y="598" font-size="12" font-family="ui-monospace, monospace" fill="#64748B">63 / 80 weighted pts</text>
+
+  <text x="925" y="576" font-size="20" font-weight="700" font-family="ui-monospace, monospace" fill="#0F172A">7.4 <tspan font-size="12" font-weight="400" fill="#64748B">/ 10</tspan></text>
+  <text x="925" y="598" font-size="12" font-family="ui-monospace, monospace" fill="#64748B">59 / 80 weighted pts</text>
+
+  <!-- Add Custom Criterion Bar -->
+  <line x1="304" y1="626" x2="1246" y2="626" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="328" y="642" width="768" height="36" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="344" y="665" font-size="13" fill="#94A3B8">Add another criterion to score (e.g., Tax impact, Learning curve, Reversibility)...</text>
+  <rect x="1108" y="642" width="114" height="36" rx="8" fill="#0F172A"/>
+  <text x="1165" y="664" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">+ Score with AI</text>
+</svg>

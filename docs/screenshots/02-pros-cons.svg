@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="1280" height="720" fill="#F7F8FA"/>
+
+  <!-- Left Sidebar -->
+  <rect x="0" y="0" width="268" height="720" fill="#FFFFFF"/>
+  <line x1="268" y1="0" x2="268" y2="720" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="20" y="38" font-size="18" font-weight="700" fill="#0F172A">The Tie Breaker</text>
+  <line x1="0" y1="64" x2="268" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="16" y="80" width="236" height="40" rx="8" fill="#0F172A"/>
+  <text x="134" y="105" text-anchor="middle" font-size="13" font-weight="600" fill="#FFFFFF">+ New Decision</text>
+  <line x1="0" y1="136" x2="268" y2="136" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="20" y="162" font-size="11" font-weight="600" fill="#64748B">Saved Decisions</text>
+  <text x="248" y="162" text-anchor="end" font-size="11" font-family="ui-monospace, monospace" fill="#64748B">2</text>
+
+  <!-- Active Saved Item -->
+  <rect x="12" y="174" width="244" height="52" rx="8" fill="#F1F5F9"/>
+  <text x="24" y="196" font-size="13" font-weight="600" fill="#0F172A">Startup CTO vs. Staff Role</text>
+  <text x="24" y="214" font-size="11" fill="#64748B">2 options · Just now</text>
+
+  <text x="24" y="250" font-size="13" font-weight="500" fill="#475569">Buy 2BR Condo vs. Rent</text>
+  <text x="24" y="268" font-size="11" fill="#64748B">2 options · Dec 6</text>
+
+  <!-- Top Header -->
+  <rect x="269" y="0" width="1011" height="64" fill="#FFFFFF"/>
+  <line x1="269" y1="64" x2="1280" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="304" y="38" font-size="13" fill="#64748B">Decisions /</text>
+  <text x="380" y="38" font-size="13" font-weight="600" fill="#0F172A">Startup CTO vs. Staff Role</text>
+
+  <!-- Header Actions -->
+  <rect x="1040" y="16" width="96" height="32" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="1088" y="36" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">Edit Inputs</text>
+  <rect x="1146" y="16" width="100" height="32" rx="8" fill="#0F172A"/>
+  <text x="1196" y="36" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">Copy Brief</text>
+
+  <!-- Decision Overview -->
+  <text x="304" y="96" font-size="12" fill="#64748B">2 options · 5 criteria · Updated Just now</text>
+  <text x="304" y="128" font-size="26" font-weight="700" fill="#0F172A">Startup CTO vs. Staff Role</text>
+  <text x="304" y="150" font-size="14" fill="#475569">Balancing concentrated Series A equity upside and executive scope against predictable compensation and family evenings.</text>
+
+  <!-- Framework Tabs -->
+  <rect x="304" y="170" width="388" height="40" rx="8" fill="#E2E8F0"/>
+  <rect x="308" y="174" width="114" height="32" rx="6" fill="#FFFFFF"/>
+  <text x="365" y="195" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">Pros &amp; Cons</text>
+  <text x="492" y="195" text-anchor="middle" font-size="13" font-weight="500" fill="#475569">Comparison Table</text>
+  <text x="626" y="195" text-anchor="middle" font-size="13" font-weight="500" fill="#475569">SWOT Analysis</text>
+
+  <!-- Weighted Balance Ledger -->
+  <rect x="304" y="228" width="942" height="148" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="328" y="256" font-size="14" font-weight="600" fill="#0F172A">Weighted Balance Ledger</text>
+  <text x="328" y="274" font-size="12" fill="#64748B">Adjust any item weight (1–5) or ignore factors that do not matter to you. Scores recalculate live.</text>
+
+  <!-- Option 1 Balance Box (Selected) -->
+  <rect x="328" y="290" width="438" height="68" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="344" y="314" font-size="14" font-weight="600" fill="#0F172A">Join Series A Startup</text>
+  <text x="750" y="314" text-anchor="end" font-size="14" font-weight="700" font-family="ui-monospace, monospace" fill="#15803D">+6</text>
+  <rect x="344" y="324" width="406" height="6" rx="3" fill="#FEE2E2"/>
+  <rect x="344" y="324" width="268" height="6" rx="3" fill="#16A34A"/>
+  <text x="344" y="348" font-size="11" font-family="ui-monospace, monospace" fill="#64748B">+14 pro · -8 con</text>
+  <text x="750" y="348" text-anchor="end" font-size="11" font-weight="600" fill="#0F172A">Leading</text>
+
+  <!-- Option 2 Balance Box -->
+  <rect x="784" y="290" width="438" height="68" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="800" y="314" font-size="14" font-weight="600" fill="#0F172A">Stay as Staff Engineer</text>
+  <text x="1206" y="314" text-anchor="end" font-size="14" font-weight="700" font-family="ui-monospace, monospace" fill="#15803D">+3</text>
+  <rect x="800" y="324" width="406" height="6" rx="3" fill="#FEE2E2"/>
+  <rect x="800" y="324" width="236" height="6" rx="3" fill="#16A34A"/>
+  <text x="800" y="348" font-size="11" font-family="ui-monospace, monospace" fill="#64748B">+11 pro · -8 con</text>
+  <text x="1206" y="348" text-anchor="end" font-size="11" font-weight="500" fill="#64748B">Inspect</text>
+
+  <!-- Pros & Cons 2-Column Detail Card -->
+  <rect x="304" y="392" width="942" height="304" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="328" y="424" font-size="18" font-weight="700" fill="#0F172A">Join Series A Startup</text>
+  <text x="328" y="444" font-size="12" fill="#64748B">High-ownership founding leadership with equity upside and accelerated executive trajectory.</text>
+  <line x1="328" y1="460" x2="1222" y2="460" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Left Column: Pros -->
+  <text x="328" y="486" font-size="13" font-weight="700" fill="#166534">Pros</text>
+  <text x="366" y="486" font-size="12" fill="#64748B">4 active</text>
+  <text x="752" y="486" text-anchor="end" font-size="12" font-weight="600" font-family="ui-monospace, monospace" fill="#15803D">+14 pts</text>
+  <line x1="328" y1="498" x2="752" y2="498" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="328" y="522" font-size="13" font-weight="600" fill="#0F172A">Meaningful early equity ownership</text>
+  <text x="556" y="522" font-size="12" fill="#64748B">· Financial</text>
+  <text x="328" y="540" font-size="12" fill="#475569">Series A founding grants offer asymmetric wealth potential if the</text>
+  <text x="328" y="556" font-size="12" fill="#475569">company reaches Series B/C valuation milestones.</text>
+  <text x="328" y="578" font-size="11" fill="#64748B">Weight</text>
+  <rect x="374" y="564" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="385" y="579" text-anchor="middle" font-size="12" fill="#475569">−</text>
+  <text x="408" y="579" text-anchor="middle" font-size="12" font-weight="700" font-family="ui-monospace, monospace" fill="#0F172A">4</text>
+  <rect x="420" y="564" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="431" y="579" text-anchor="middle" font-size="12" fill="#475569">+</text>
+  <text x="452" y="578" font-size="11" fill="#64748B">Major</text>
+  <text x="752" y="578" text-anchor="end" font-size="11" fill="#64748B">Ignore</text>
+
+  <line x1="328" y1="596" x2="752" y2="596" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="328" y="620" font-size="13" font-weight="600" fill="#0F172A">Direct C-suite &amp; hiring authority</text>
+  <text x="540" y="620" font-size="12" fill="#64748B">· Growth</text>
+  <text x="328" y="638" font-size="12" fill="#475569">Architecting the org from 5 to 25 engineers compresses 5 years of</text>
+  <text x="328" y="654" font-size="12" fill="#475569">VP-track leadership experience into 24 months.</text>
+  <text x="328" y="676" font-size="11" fill="#64748B">Weight  [ − ]  3  [ + ]  Strong</text>
+
+  <!-- Right Column: Cons -->
+  <text x="794" y="486" font-size="13" font-weight="700" fill="#991B1B">Cons</text>
+  <text x="836" y="486" font-size="12" fill="#64748B">3 active</text>
+  <text x="1222" y="486" text-anchor="end" font-size="12" font-weight="600" font-family="ui-monospace, monospace" fill="#B91C1C">-8 pts</text>
+  <line x1="794" y1="498" x2="1222" y2="498" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="794" y="522" font-size="13" font-weight="600" fill="#0F172A">Unpredictable evening &amp; on-call demands</text>
+  <text x="1056" y="522" font-size="12" fill="#64748B">· Lifestyle</text>
+  <text x="794" y="540" font-size="12" fill="#475569">Customer escalations and fundraising crunches directly threaten</text>
+  <text x="794" y="556" font-size="12" fill="#475569">your stated priority of protected family evenings.</text>
+  <text x="794" y="578" font-size="11" fill="#64748B">Weight</text>
+  <rect x="840" y="564" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="851" y="579" text-anchor="middle" font-size="12" fill="#475569">−</text>
+  <text x="874" y="579" text-anchor="middle" font-size="12" font-weight="700" font-family="ui-monospace, monospace" fill="#0F172A">4</text>
+  <rect x="886" y="564" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="897" y="579" text-anchor="middle" font-size="12" fill="#475569">+</text>
+  <text x="918" y="578" font-size="11" fill="#64748B">Major</text>
+  <text x="1222" y="578" text-anchor="end" font-size="11" fill="#64748B">Ignore</text>
+
+  <line x1="794" y1="596" x2="1222" y2="596" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="794" y="620" font-size="13" font-weight="600" fill="#0F172A">Lower base cash &amp; runway exposure</text>
+  <text x="1024" y="620" font-size="12" fill="#64748B">· Risk</text>
+  <text x="794" y="638" font-size="12" fill="#475569">Liquid compensation drops while startup survival relies on hitting</text>
+  <text x="794" y="654" font-size="12" fill="#475569">Series B metrics before the next market cycle.</text>
+  <text x="794" y="676" font-size="11" fill="#64748B">Weight  [ − ]  2  [ + ]  Moderate</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="1280" height="720" fill="#F7F8FA"/>
+
+  <!-- Left Sidebar -->
+  <rect x="0" y="0" width="268" height="720" fill="#FFFFFF"/>
+  <line x1="268" y1="0" x2="268" y2="720" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="20" y="38" font-size="18" font-weight="700" fill="#0F172A">The Tie Breaker</text>
+  <line x1="0" y1="64" x2="268" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="16" y="80" width="236" height="40" rx="8" fill="#0F172A"/>
+  <text x="134" y="105" text-anchor="middle" font-size="13" font-weight="600" fill="#FFFFFF">+ New Decision</text>
+  <line x1="0" y1="136" x2="268" y2="136" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="12" y="156" width="244" height="52" rx="8" fill="#F1F5F9"/>
+  <text x="24" y="178" font-size="13" font-weight="600" fill="#0F172A">Startup CTO vs. Staff Role</text>
+  <text x="24" y="196" font-size="11" fill="#64748B">2 options · Just now</text>
+
+  <!-- Top Header -->
+  <rect x="269" y="0" width="1011" height="64" fill="#FFFFFF"/>
+  <line x1="269" y1="64" x2="1280" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="304" y="38" font-size="13" fill="#64748B">Decisions /</text>
+  <text x="380" y="38" font-size="13" font-weight="600" fill="#0F172A">Startup CTO vs. Staff Role</text>
+
+  <!-- Framework Tabs -->
+  <rect x="304" y="80" width="388" height="38" rx="8" fill="#E2E8F0"/>
+  <text x="365" y="104" text-anchor="middle" font-size="13" font-weight="500" fill="#475569">Pros &amp; Cons</text>
+  <text x="492" y="104" text-anchor="middle" font-size="13" font-weight="500" fill="#475569">Comparison Table</text>
+  <rect x="568" y="84" width="120" height="30" rx="6" fill="#FFFFFF"/>
+  <text x="628" y="104" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">SWOT Analysis</text>
+
+  <!-- Option Switcher on Right -->
+  <rect x="920" y="80" width="326" height="38" rx="8" fill="#E2E8F0"/>
+  <rect x="924" y="84" width="164" height="30" rx="6" fill="#FFFFFF"/>
+  <text x="1006" y="104" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Join Series A Startup</text>
+  <text x="1166" y="104" text-anchor="middle" font-size="12" font-weight="500" fill="#475569">Stay as Staff</text>
+
+  <!-- 2x2 SWOT Card -->
+  <rect x="304" y="132" width="942" height="330" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="775" y1="132" x2="775" y2="462" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="304" y1="297" x2="1246" y2="297" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Strengths -->
+  <text x="328" y="160" font-size="13" font-weight="700" fill="#166534">Strengths</text>
+  <text x="752" y="160" text-anchor="end" font-size="11" fill="#64748B">Internal · Helpful</text>
+  <line x1="328" y1="170" x2="752" y2="170" stroke="#F1F5F9" stroke-width="1"/>
+  <text x="328" y="194" font-size="13" font-weight="600" fill="#0F172A">End-to-end architectural ownership <tspan font-weight="400" font-size="11" fill="#64748B">· High impact</tspan></text>
+  <text x="328" y="212" font-size="12" fill="#475569">Set technical standards, hiring bar, and product velocity directly.</text>
+  <text x="328" y="242" font-size="13" font-weight="600" fill="#0F172A">18-month personal cash buffer <tspan font-weight="400" font-size="11" fill="#64748B">· High impact</tspan></text>
+  <text x="328" y="260" font-size="12" fill="#475569">Strong savings absorb base-salary drop without financial stress.</text>
+
+  <!-- Weaknesses -->
+  <text x="798" y="160" font-size="13" font-weight="700" fill="#92400E">Weaknesses</text>
+  <text x="1222" y="160" text-anchor="end" font-size="11" fill="#64748B">Internal · Harmful</text>
+  <line x1="798" y1="170" x2="1222" y2="170" stroke="#F1F5F9" stroke-width="1"/>
+  <text x="798" y="194" font-size="13" font-weight="600" fill="#0F172A">Zero middle-management layer <tspan font-weight="400" font-size="11" fill="#64748B">· High impact</tspan></text>
+  <text x="798" y="212" font-size="12" fill="#475569">Every hiring, outage, and roadmap conflict lands on your desk first.</text>
+  <text x="798" y="242" font-size="13" font-weight="600" fill="#0F172A">Illiquid equity concentration <tspan font-weight="400" font-size="11" fill="#64748B">· Medium impact</tspan></text>
+  <text x="798" y="260" font-size="12" fill="#475569">Compensation upside remains locked on paper for 5+ years.</text>
+
+  <!-- Opportunities -->
+  <text x="328" y="325" font-size="13" font-weight="700" fill="#1E40AF">Opportunities</text>
+  <text x="752" y="325" text-anchor="end" font-size="11" fill="#64748B">External · Helpful</text>
+  <line x1="328" y1="335" x2="752" y2="335" stroke="#F1F5F9" stroke-width="1"/>
+  <text x="328" y="359" font-size="13" font-weight="600" fill="#0F172A">Fast-track to VP / CTO market tier <tspan font-weight="400" font-size="11" fill="#64748B">· High impact</tspan></text>
+  <text x="328" y="377" font-size="12" fill="#475569">Even if the startup plateaus, executive pedigree elevates future offers.</text>
+  <text x="328" y="407" font-size="13" font-weight="600" fill="#0F172A">Negotiate structured remote hours <tspan font-weight="400" font-size="11" fill="#64748B">· Medium impact</tspan></text>
+  <text x="328" y="425" font-size="12" fill="#475569">Co-founders may agree to protected dinner hours before signing.</text>
+
+  <!-- Threats -->
+  <text x="798" y="325" font-size="13" font-weight="700" fill="#991B1B">Threats</text>
+  <text x="1222" y="325" text-anchor="end" font-size="11" fill="#64748B">External · Harmful</text>
+  <line x1="798" y1="335" x2="1222" y2="335" stroke="#F1F5F9" stroke-width="1"/>
+  <text x="798" y="359" font-size="13" font-weight="600" fill="#0F172A">Series B fundraising headwinds <tspan font-weight="400" font-size="11" fill="#64748B">· High impact</tspan></text>
+  <text x="798" y="377" font-size="12" fill="#475569">Tighter venture benchmarks could compress runway within 18 months.</text>
+  <text x="798" y="407" font-size="13" font-weight="600" fill="#0F172A">Founder alignment drift <tspan font-weight="400" font-size="11" fill="#64748B">· Medium impact</tspan></text>
+  <text x="798" y="425" font-size="12" fill="#475569">Unrealistic shipping expectations may erode trust and work-life balance.</text>
+
+  <!-- Tie-Breaker Verdict Card -->
+  <rect x="304" y="478" width="942" height="218" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="328" y="504" font-size="11" font-weight="700" fill="#1D4ED8">Tie-Breaker Verdict <tspan font-weight="400" fill="#64748B">· AI Edge: Join Series A Startup · Your Pros/Cons: Join Series A Startup · Your Matrix: Join Series A Startup</tspan></text>
+  <text x="328" y="532" font-size="20" font-weight="700" fill="#0F172A">Take the Series A role—only if evening boundaries are explicit.</text>
+  <text x="328" y="554" font-size="13" fill="#475569">Your 18-month runway de-risks the base-pay dip while executive scope compounds faster than staying put. The sole</text>
+  <text x="328" y="572" font-size="13" fill="#475569">real deal-breaker is founder operating rhythm around weekday evenings.</text>
+
+  <!-- What-If Refinement Bar -->
+  <line x1="304" y1="594" x2="1246" y2="594" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="305" y="595" width="940" height="100" rx="0" fill="#F8FAFC"/>
+  <text x="328" y="622" font-size="13" font-weight="600" fill="#0F172A">Test a "What If" scenario</text>
+  <rect x="328" y="636" width="772" height="38" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="344" y="660" font-size="13" fill="#94A3B8">e.g., "What if they guarantee 0.8% equity and 2 remote days per week?"</text>
+  <rect x="1112" y="636" width="110" height="38" rx="8" fill="#0F172A"/>
+  <text x="1167" y="660" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">Re-evaluate →</text>
+</svg>

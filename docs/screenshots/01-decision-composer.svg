@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <!-- App Canvas -->
+  <rect width="1280" height="720" fill="#F7F8FA"/>
+
+  <!-- Left Sidebar -->
+  <rect x="0" y="0" width="268" height="720" fill="#FFFFFF"/>
+  <line x1="268" y1="0" x2="268" y2="720" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Sidebar Header -->
+  <text x="20" y="38" font-size="18" font-weight="700" fill="#0F172A" letter-spacing="-0.3">The Tie Breaker</text>
+  <line x1="0" y1="64" x2="268" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- New Decision Button -->
+  <rect x="16" y="80" width="236" height="40" rx="8" fill="#0F172A"/>
+  <text x="134" y="105" text-anchor="middle" font-size="13" font-weight="600" fill="#FFFFFF">+ New Decision</text>
+
+  <!-- Search Box -->
+  <rect x="16" y="132" width="236" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="36" y="155" font-size="12" fill="#94A3B8">Filter decisions...</text>
+  <line x1="0" y1="184" x2="268" y2="184" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Saved Decisions Header -->
+  <text x="20" y="210" font-size="11" font-weight="600" fill="#64748B">Saved Decisions</text>
+  <text x="248" y="210" text-anchor="end" font-size="11" font-family="ui-monospace, monospace" fill="#64748B">2</text>
+
+  <!-- Saved Item 1 -->
+  <text x="24" y="242" font-size="13" font-weight="600" fill="#334155">Startup CTO vs. Staff Role</text>
+  <text x="24" y="259" font-size="11" fill="#64748B">2 options · 2h ago</text>
+
+  <!-- Saved Item 2 -->
+  <text x="24" y="294" font-size="13" font-weight="600" fill="#334155">Buy 2BR Condo vs. Rent</text>
+  <text x="24" y="311" font-size="11" fill="#64748B">2 options · Dec 6</text>
+
+  <!-- Sidebar Footer -->
+  <line x1="0" y1="676" x2="268" y2="676" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="20" y="702" font-size="11" fill="#64748B">Saved locally in your browser</text>
+
+  <!-- Top Header Bar -->
+  <rect x="269" y="0" width="1011" height="64" fill="#FFFFFF"/>
+  <line x1="269" y1="64" x2="1280" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="304" y="38" font-size="13" fill="#64748B">Decisions</text>
+  <text x="372" y="38" font-size="13" fill="#CBD5E1">/</text>
+  <text x="386" y="38" font-size="13" font-weight="600" fill="#0F172A">New Decision</text>
+
+  <!-- Main Heading -->
+  <text x="356" y="122" font-size="30" font-weight="700" fill="#0F172A" letter-spacing="-0.6">Settle the tradeoff with clarity.</text>
+  <text x="356" y="148" font-size="14" fill="#475569">Describe the decision you are weighing. We will build an interactive Pros &amp; Cons ledger,</text>
+  <text x="356" y="168" font-size="14" fill="#475569">a weighted Comparison Table, and a SWOT Analysis.</text>
+
+  <!-- Composer Card -->
+  <rect x="356" y="190" width="836" height="368" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Question Field -->
+  <text x="388" y="224" font-size="13" font-weight="600" fill="#0F172A">What decision do you need to make?</text>
+  <rect x="388" y="234" width="772" height="66" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="404" y="260" font-size="14" fill="#0F172A">Should I leave my Staff Engineer role at a public company to become</text>
+  <text x="404" y="280" font-size="14" fill="#0F172A">Founding Head of Engineering at a Series A startup?</text>
+
+  <!-- Options Row -->
+  <text x="388" y="326" font-size="13" font-weight="600" fill="#0F172A">Options to compare</text>
+  <text x="518" y="326" font-size="12" fill="#64748B">Optional — leave blank to auto-detect</text>
+  <text x="1160" y="326" text-anchor="end" font-size="12" font-weight="600" fill="#1D4ED8">+ Add option</text>
+
+  <rect x="388" y="336" width="378" height="38" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="404" y="360" font-size="13" fill="#0F172A">Join Series A Startup</text>
+
+  <rect x="782" y="336" width="378" height="38" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="798" y="360" font-size="13" fill="#0F172A">Stay as Staff Engineer</text>
+
+  <!-- Context Field -->
+  <text x="388" y="402" font-size="13" font-weight="600" fill="#0F172A">Context, constraints, or priorities</text>
+  <text x="606" y="402" font-size="12" fill="#64748B">Optional</text>
+  <rect x="388" y="412" width="772" height="54" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="404" y="436" font-size="13" fill="#475569">18 months of cash runway, want meaningful equity upside, but value predictable</text>
+  <text x="404" y="454" font-size="13" fill="#475569">evenings with family over the next 2 years.</text>
+
+  <!-- Bottom Action Bar -->
+  <line x1="388" y1="486" x2="1160" y2="486" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="388" y="524" font-size="12" font-weight="500" fill="#64748B">Open first in</text>
+
+  <!-- Segmented Control -->
+  <rect x="470" y="502" width="320" height="36" rx="8" fill="#F1F5F9"/>
+  <rect x="474" y="506" width="98" height="28" rx="6" fill="#FFFFFF"/>
+  <text x="523" y="524" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Pros &amp; Cons</text>
+  <text x="633" y="524" text-anchor="middle" font-size="12" font-weight="500" fill="#475569">Comparison Table</text>
+  <text x="744" y="524" text-anchor="middle" font-size="12" font-weight="500" fill="#475569">SWOT Analysis</text>
+
+  <!-- Primary CTA -->
+  <rect x="996" y="501" width="164" height="38" rx="8" fill="#1D4ED8"/>
+  <text x="1078" y="525" text-anchor="middle" font-size="13" font-weight="600" fill="#FFFFFF">Analyze Decision →</text>
+
+  <!-- Quick-Start Scenarios -->
+  <text x="356" y="594" font-size="13" font-weight="600" fill="#0F172A">Start from a realistic scenario</text>
+  <text x="1192" y="594" text-anchor="end" font-size="12" fill="#64748B">Click to pre-fill and customize</text>
+
+  <!-- Scenario Card 1 -->
+  <rect x="356" y="608" width="410" height="86" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="374" y="630" font-size="11" fill="#64748B">Career · 2 options</text>
+  <text x="374" y="651" font-size="13" font-weight="600" fill="#0F172A">Startup leadership vs. big tech stability</text>
+  <text x="374" y="672" font-size="12" fill="#64748B">Should I leave my Staff Engineer role for a Series A...</text>
+
+  <!-- Scenario Card 2 -->
+  <rect x="782" y="608" width="410" height="86" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="800" y="630" font-size="11" fill="#64748B">Housing · 2 options</text>
+  <text x="800" y="651" font-size="13" font-weight="600" fill="#0F172A">Buy a condo now vs. keep renting and investing</text>
+  <text x="800" y="672" font-size="12" fill="#64748B">Should I buy a 2-bedroom condo with 20% down or...</text>
+</svg>
