@@ -1,0 +1,6 @@
+{
+  "name": "The Tie Breaker",
+  "description": "AI-powered decision studio that breaks deadlocks with interactive Pros & Cons lists, weighted Comparison Tables, and SWOT analyses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
